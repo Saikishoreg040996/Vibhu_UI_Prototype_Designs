@@ -200,11 +200,11 @@
         {
           "name": "Airlink Home UI Prototype",
           "slug": "airlink-home-ui-prototype",
-          "entryFile": "EventSphere AirLink Storefront (standalone) (3).html",
+          "entryFile": "EventSphere Design System – EventSphere AirLink Storefront.html",
           "files": [
             {
-              "name": "EventSphere AirLink Storefront (standalone) (3).html",
-              "path": "projects/event-ticketing-saas-platform-mra5hejz/prototypes/airlink-home-ui-prototype/EventSphere AirLink Storefront (standalone) (3).html"
+              "name": "EventSphere Design System – EventSphere AirLink Storefront.html",
+              "path": "projects/event-ticketing-saas-platform-mra5hejz/prototypes/airlink-home-ui-prototype/EventSphere Design System – EventSphere AirLink Storefront.html"
             }
           ]
         },
@@ -264,7 +264,7 @@
           ]
         }
       ],
-      "updatedAt": "2026-11-02T05:32:51.308Z",
+      "updatedAt": "2026-12-07T10:20:34.306Z",
       "access": {
         "algorithm": "PBKDF2-SHA256",
         "iterations": 210000,
