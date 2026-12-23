@@ -262,9 +262,20 @@
               "path": "projects/event-ticketing-saas-platform-mra5hejz/prototypes/airlink-static-pages-ui-prototype/EventSphere AirLink Pages (standalone) (3).html"
             }
           ]
+        },
+        {
+          "name": "Organizer's Manage Reviews UI Prototype",
+          "slug": "organizer-s-manage-reviews-ui-prototype",
+          "entryFile": "EventSphere Design System - EventSphere Reviews.html",
+          "files": [
+            {
+              "name": "EventSphere Design System - EventSphere Reviews.html",
+              "path": "projects/event-ticketing-saas-platform-mra5hejz/prototypes/organizer-s-manage-reviews-ui-prototype/EventSphere Design System - EventSphere Reviews.html"
+            }
+          ]
         }
       ],
-      "updatedAt": "2026-12-07T10:20:34.306Z",
+      "updatedAt": "2026-12-23T05:03:12.601Z",
       "access": {
         "algorithm": "PBKDF2-SHA256",
         "iterations": 210000,
